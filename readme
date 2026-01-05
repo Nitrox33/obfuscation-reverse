@@ -1,0 +1,3 @@
+This is the obfuscation work for the reverse engineering project.
+
+The goal is to create a simple script in C (or Rust, Python, etc.) that will be reverse engineered by another group.
